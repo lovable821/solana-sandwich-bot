@@ -1,6 +1,6 @@
 # Solana MEV Sandwich Bot | High-Performance Arbitrage Bot
 
-[![GitHub stars](https://img.shields.io/github/stars/cryptoking-max/solana-sandwich-bot?style=social)](https://github.com/cryptoking-max)
+[![GitHub stars](https://img.shields.io/github/stars/lovable821/solana-sandwich-bot?style=social)](https://github.com/lovable821)
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-blue)](https://t.me/cryptokingmax0)
 [![Website](https://img.shields.io/badge/Website-cryptokingmax.com-green)](https://cryptokingmax.com)
 
@@ -43,7 +43,7 @@ A high-performance MEV (Maximal Extractable Value) sandwich bot for Solana block
 
 1. **Clone the Repository**:
 ```bash
-git clone https://github.com/cryptoking-max/solana-sandwich-bot.git
+git clone https://github.com/lovable821/solana-sandwich-bot.git
 cd solana-sandwich-bot
 ```
 
@@ -126,7 +126,7 @@ npm start
 
 ## 🤝 Support & Community
 
-- **GitHub**: [github.com/cryptoking-max](https://github.com/cryptoking-max)
+- **GitHub**: [github.com/lovable821](https://github.com/lovable821)
 - **Website**: [cryptokingmax.com](https://cryptokingmax.com)
 
 ## ⚠️ Disclaimer
